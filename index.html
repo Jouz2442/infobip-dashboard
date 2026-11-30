@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta http-equiv="refresh" content="7200">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leads, abiertos/cerrados y SLA – Noviembre 2026</title>
+<link rel="stylesheet" href="/styles.css">
+</head><body><main>
+<h1>Leads abiertos, cerrados y SLA</h1>
+<p class="sub" id="sub"></p>
+<div class="bar"><span class="lb">Call</span><div class="grp" id="gc"></div><span class="lb">Programa</span><div class="grp" id="gp"></div><span class="lb">Lead</span><div class="grp" id="ge"></div></div>
+<div class="bar"><span class="lb">Fuente</span><div class="grp" id="gf"></div></div>
+<div class="bar"><span class="lb">SLA</span><div class="grp" id="gs"></div></div>
+<div class="kpis" id="kp"></div>
+<div class="card"><h2>Leads por día</h2><div id="ch"></div><div class="leg"><span><span class="dot" style="background:var(--ab)"></span>Abiertos (1 o más mensajes entrantes)</span><span><span class="dot" style="background:var(--ce)"></span>Cerrados (0 mensajes entrantes)</span></div></div>
+<div class="card"><h2>Por call, programa y fuente</h2><div class="sc" id="t1"></div></div>
+<div class="card"><h2>Detalle diario: abiertos, cerrados, ON/OFF y SLA</h2><div class="sc" id="t2"></div></div>
+<div class="card"><h2>Por hora de creación</h2><div class="bar"><div class="grp" id="gm"></div></div><div class="sc" id="t3"></div></div>
+<div class="card"><h2>Por agente</h2><div class="sc" id="t4"></div>
+<p class="note">Cada lead es una conversación del reporte, contada por su fecha de creación. Abierto: public_messages_inbound ≥ 1; cerrado: = 0. Horario ON: creado entre las 9:00 y las 16:59, de lunes a sábado (la misma regla de tu Excel); el resto es OFF. SLA tiempo real: de la creación a la primera respuesta del agente, solo en leads con respuesta (sin respuesta se omiten). SLA como en tu Excel: diferencia entre la hora del día de creación y la de respuesta, sin contar el cambio de día, y con 0 en los leads sin respuesta. La fuente sale del nombre de la cola; "Inbound" son las colas leadsinbound. Se excluyó la cola de pruebas.</p></div>
+</main><script src="/app.js" defer></script></body></html>
